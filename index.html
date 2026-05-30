@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Santosh Khairmode | Video Editor Portfolio</title>
+    <meta
+      name="description"
+      content="Professional video editor portfolio of Santosh Khairmode featuring reels, shorts, YouTube edits, and cinematic visual storytelling."
+    />
+    <meta
+      name="keywords"
+      content="video editor, portfolio, reels editor, shorts editing, YouTube video editing, motion graphics, color grading"
+    />
+    <meta name="author" content="Santosh Khairmode" />
+    <meta property="og:title" content="Santosh Khairmode | Video Editor Portfolio" />
+    <meta
+      property="og:description"
+      content="Transforming raw footage into engaging visual stories."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="resoreces/profilpic.jpeg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" id="page-loader" aria-label="Loading website">
+      <div class="loader-ring"></div>
+      <p>Loading cinematic experience</p>
+    </div>
+
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+
+    <header class="site-header glass">
+      <a href="#home" class="brand" id="brand-name">Santosh Khairmode</a>
+      <button class="menu-btn" id="menu-btn" aria-label="Toggle navigation">Menu</button>
+      <nav id="site-nav" class="site-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <aside class="floating-social" id="floating-social"></aside>
+
+    <main>
+      <section id="home" class="hero section">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Freelance Video Editor</p>
+          <h1 id="hero-name">Santosh Khairmode</h1>
+          <h2 id="hero-title">Video Editor | Content Creator</h2>
+          <p id="hero-tagline" class="hero-tagline">
+            Transforming raw footage into engaging visual stories.
+          </p>
+          <div class="hero-cta">
+            <a id="hero-work-btn" class="btn primary" href="#portfolio">View My Work</a>
+            <a id="hero-contact-btn" class="btn secondary" href="#contact">Contact Me</a>
+          </div>
+          <div class="stats" id="stats-grid"></div>
+        </div>
+        <div class="hero-media reveal">
+          <div class="profile-frame glass">
+            <img id="hero-image" src="" alt="Santosh Khairmode profile" loading="eager" />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="about-text glass reveal">
+          <h2>About Santosh Khairmode</h2>
+          <p id="about-intro"></p>
+          <div class="chips" id="skills-list"></div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section portfolio">
+        <div class="section-head reveal">
+          <p class="eyebrow">Portfolio Showcase</p>
+          <h3>Selected edits and campaign-ready visuals</h3>
+        </div>
+        <div class="filter-row reveal" id="portfolio-filters"></div>
+        <div class="project-grid" id="project-grid"></div>
+      </section>
+
+      <section id="services" class="section services">
+        <div class="section-head reveal">
+          <p class="eyebrow">Services</p>
+          <h3>Editing solutions built for creators and brands</h3>
+        </div>
+        <div class="service-grid" id="service-grid"></div>
+      </section>
+
+      <section id="experience" class="section experience">
+        <div class="section-head reveal">
+          <p class="eyebrow">Experience & Achievements</p>
+          <h3>Growth through craft, consistency, and results</h3>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="section-head reveal">
+          <p class="eyebrow">Contact</p>
+          <h3>Let us build your next standout video</h3>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-cards" id="contact-cards"></div>
+          <form id="contact-form" class="contact-form glass">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="email" name="email" placeholder="Your Email" required />
+            <input type="text" name="subject" placeholder="Project Type" required />
+            <textarea name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+            <button class="btn primary" type="submit">Send Inquiry</button>
+            <p id="contact-status" class="contact-status" aria-live="polite"></p>
+          </form>
+        </div>
+        <a id="resume-btn" class="btn secondary resume-btn" href="#" download="Santosh_Khairmode_Resume.pdf"
+          >Download Resume</a
+        >
+      </section>
+    </main>
+
+    <footer class="site-footer glass">
+      <p id="footer-copy"></p>
+      <div id="footer-links" class="footer-links"></div>
+    </footer>
+
+    <div class="video-modal" id="video-modal" aria-hidden="true">
+      <button class="close-modal" id="close-modal" aria-label="Close video">x</button>
+      <div class="video-wrap" id="video-wrap"></div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="script.js" defer></script>
+  </body>
+</html>
